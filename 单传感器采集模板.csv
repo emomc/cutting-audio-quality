@@ -1,0 +1,1 @@
+﻿role,batch,board_id,cut_id,installation_id,label,wav_path,channel,stable_start_s,stable_end_s,distance_mm,angle_deg,sensor_model,gain_db,head_id,material,thickness_mm,power_kw,gas,speed_m_min,focus_mm,clip_ceiling,gas_pressure_bar,acquired_at,recipe_id
